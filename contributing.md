@@ -188,6 +188,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Party Animals · Updated 2026-12-16 · Shared under the MIT License*
+*Party Animals · Updated 2026-12-17 · Shared under the MIT License*
 
-<!-- updated 2026-12-16 -->
+<!-- updated 2026-12-17 -->
